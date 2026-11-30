@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srushti | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Portfolio</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="hero" class="hero">
+      <h1>Hi, I’m Srushti.</h1>
+      <p class="subtitle">
+        A Computer Science student who enjoys turning ideas into interactive web experiences.
+      </p>
+      <p class="subtext">
+        I’m currently exploring Web Development, Python, AI &amp; Problem Solving.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="https://github.com/SrushtiNavale-02" target="_blank" class="btn btn-outline">GitHub</a>
+        <a href="https://www.linkedin.com/in/srushtinavale" target="_blank" class="btn btn-outline">LinkedIn</a>
+      </div>
+
+      <p class="tech-line">HTML &bull; CSS &bull; JavaScript &bull; Python</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I'm a Computer Science student passionate about building things and learning by doing. 
+        I started with web development and have been experimenting with HTML, CSS, JavaScript and 
+        Python through small projects.
+      </p>
+      <p>
+        I'm currently working on strengthening my programming fundamentals while exploring AI, 
+        web development and software engineering.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Languages</h3>
+          <ul>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </div>
+
+        <div class="skill-box">
+          <h3>Currently Exploring</h3>
+          <ul>
+            <li>Git &amp; GitHub</li>
+            <li>Responsive Web Design</li>
+            <li>JavaScript DOM &amp; APIs</li>
+            <li>Python Projects</li>
+            <li>AI &amp; Prompt Engineering</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <h3>🐱 Cat Toggle Switch</h3>
+          <p class="project-tags">HTML &bull; CSS &bull; JavaScript</p>
+          <p class="project-desc">
+            An interactive toggle switch project where JavaScript controls the cat and bulb states through DOM manipulation.
+          </p>
+          <div class="project-links">
+            <a href="https://srushtinavale-02.github.io/js-cat-toggle-project/" target="_blank">Live Demo &rarr;</a>
+            <a href="https://github.com/SrushtiNavale-02/js-cat-toggle-project" target="_blank">GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>💡 Neon Counter</h3>
+          <p class="project-tags">HTML &bull; CSS &bull; JavaScript</p>
+          <p class="project-desc">
+            A visually styled counter application demonstrating JavaScript event handling, DOM manipulation and dynamic UI updates.
+          </p>
+          <div class="project-links">
+            <a href="https://srushtinavale-02.github.io/Neon-Counter/" target="_blank">Live Demo &rarr;</a>
+            <a href="https://github.com/SrushtiNavale-02/Neon-Counter" target="_blank">GitHub &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h3>🎯 Guessing Game</h3>
+          <p class="project-tags">HTML &bull; CSS &bull; JavaScript</p>
+          <p class="project-desc">
+            An interactive number guessing game with a custom UI, user input handling, game logic and dynamic feedback.
+          </p>
+          <div class="project-links">
+            <a href="https://srushtinavale-02.github.io/Number-Guessing-Game/" target="_blank">Live Demo &rarr;</a>
+            <a href="https://github.com/SrushtiNavale-02/Number-Guessing-Game" target="_blank ">GitHub &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <div class="education-item">
+        <h3>B.Tech — Computer Science &amp; Engineering</h3>
+        <p class="edu-school">ITM Skills University, Kharghar</p>
+        <p class="edu-year">2026–Present</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Srushti. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
